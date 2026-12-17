@@ -6,18 +6,18 @@ import Layout from './components/Layout/Layout';
 import ProtectedRoute from './components/ProtectedRoute';
 
 // Pages
-import Home from './pages/Home';
-import Explore from './pages/Explore';
-import Submit from './pages/Submit';
-import Dashboard from './pages/Dashboard';
-import Pricing from './pages/Pricing';
-import About from './pages/About';
-import Contact from './pages/Contact';
-import Login from './pages/Auth/Login';
-import Signup from './pages/Auth/Signup';
-import Terms from './pages/Legal/Terms';
-import Privacy from './pages/Legal/Privacy';
-import Cookies from './pages/Legal/Cookies';
+import Home from './views/Home';
+import Explore from './views/Explore';
+import Submit from './views/Submit';
+import Dashboard from './views/Dashboard';
+import Pricing from './views/Pricing';
+import About from './views/About';
+import Contact from './views/Contact';
+import Login from './views/Auth/Login';
+import Signup from './views/Auth/Signup';
+import Terms from './views/Legal/Terms';
+import Privacy from './views/Legal/Privacy';
+import Cookies from './views/Legal/Cookies';
 
 function App() {
   return (

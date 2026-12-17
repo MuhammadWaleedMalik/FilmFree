@@ -85,8 +85,8 @@ const Terms: React.FC = () => {
                   If you have any questions about these Terms of Service, please contact us at:
                 </p>
                 <ul className="mt-4 text-gray-300 space-y-2">
-                  <li>Email: legal@filmfreeway.com</li>
-                  <li>Phone: +1 (555) 123-4567</li>
+                  <li>Email: dairyanimhusb@info.com</li>
+                  <li>Phone: 12345678</li>
                   <li>Address: 123 Film Street, Los Angeles, CA 90028</li>
                 </ul>
               </div>
